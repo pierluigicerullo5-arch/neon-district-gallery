@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Neon District Gallery – Tickets</title>
+<style>
+body {
+background-color: #0a0a0a;
+color: #ffffff;
+font-family: Arial, sans-serif;
+padding: 40px;
+}
+h1 { color: #ff0055; }
+.ticket-box {
+border: 1px solid #ff0055;
+padding: 20px;
+max-width: 420px;
+}
+input, select {
+width: 100%;
+padding: 8px;
+margin-bottom: 12px;
+}
+button {
+background-color: #ff0055;
+color: white;
+border: none;
+padding: 10px;
+width: 100%;
+}
+.hidden { display: none; }
+a { color: #00ffff; }
+</style>
+
+<script>
+function submitForm() {
+document.getElementById("form").classList.add("hidden");
+document.getElementById("ticket").classList.remove("hidden");
+}
+</script>
+</head>
+
+<body>
+<h1>NEON DISTRICT GALLERY</h1>
+<p>The art never sleeps.</p>
+
+<div class="ticket-box">
+
+<div id="form">
+<h2>Book your ticket</h2>
+
+<label>Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Date</label>
+<input type="date" required>
+
+<label>Ticket type</label>
+<select>
+<option>Full – €8</option>
+<option>Student – €5</option>
+<option>Resident – €4</option>
+</select>
+
+<button onclick="submitForm()">Confirm & Pay</button>
+</div>
+
+<div id="ticket" class="hidden">
+<h2>Booking confirmed ✔</h2>
+<p>Your digital ticket is ready.</p>
+<p><a href="Neon_District_Gallery_Ticket.pdf" download>Download your ticket (PDF)</a></p>
+</div>
+
+</div>
+</body>
+</html>
